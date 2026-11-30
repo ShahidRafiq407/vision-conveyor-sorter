@@ -1,0 +1,5 @@
+__pycache__/
+models/
+dataset_360/
+training_data/
+runs_train/
