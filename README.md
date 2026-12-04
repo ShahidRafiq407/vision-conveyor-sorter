@@ -87,3 +87,6 @@ flowchart TD
 
 ![Paired project camera images and detection boxes for all twelve part cases.](assets/docs/paired-detection-audit.webp)
 *Paired project camera images and detection boxes for all twelve part cases.*
+
+![White square part on the conveyor in two camera views, with green localization boxes.](assets/docs/square-two-camera-detection.webp)
+*Paired square sample. Green boxes mark localized parts during dataset preparation.*
