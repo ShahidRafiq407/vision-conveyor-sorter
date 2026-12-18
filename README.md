@@ -2,7 +2,7 @@
 
 A two-camera conveyor that sorts intact parts and eight defect variants. A Python vision pipeline classifies each part and sends the routing decision to an ESP32.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Vision-Based Conveyor Sorter guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/vision-based-conveyor-sorter/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Vision-Based Conveyor Sorter guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/ai-conveyor-sorting-system/).
 
 ![CAD examples of the four intact test shapes and eight defect variants](assets/project.webp)
 
